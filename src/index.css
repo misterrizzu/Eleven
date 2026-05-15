@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-matte-black: #0a0a0a;
+  --color-ink: rgba(255, 255, 255, 0.03); /* updated for frosted glass */
+  --color-crimson: #dc2626; /* Tailwind red-600 */
+  --color-crimson-glow: rgba(220, 38, 38, 0.8);
+  --color-silver: #a1a1aa; /* Tailwind zinc-400 */
+
+  --font-bebas: 'Arial Black', Gadget, sans-serif;
+  --font-oswald: 'Arial Black', Gadget, sans-serif;
+  --font-anton: 'Arial Black', Gadget, sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+}
+
+body {
+  font-family: var(--font-montserrat);
+  background-color: var(--color-matte-black);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar for an elite feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-matte-black);
+}
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-crimson);
+}
+
+.glow-text {
+  text-shadow: 0 0 30px rgba(220, 38, 38, 0.8);
+}
+
+.glow-box {
+  box-shadow: 0 0 20px rgba(220, 38, 38, 0.4);
+  background: var(--color-crimson);
+  color: white;
+  transition: all 0.3s ease;
+  border: none !important;
+}
+
+.glow-box:hover {
+  box-shadow: 0 0 30px rgba(220, 38, 38, 0.8);
+  background: #b91c1c;
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.bg-ink {
+  background: rgba(255, 255, 255, 0.03) !important;
+  backdrop-filter: blur(12px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.border-white\/10,
+.border-white\/5,
+.border-white\/20,
+.border-white\/30 {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.bg-matte-black {
+  background-color: var(--color-matte-black) !important;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Base style for full bleed sections */
+section {
+  position: relative;
+  overflow: hidden;
+}
